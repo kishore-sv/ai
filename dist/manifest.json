@@ -20,7 +20,7 @@
   "content_scripts": [
     {
       "js": [
-        "assets/content.tsx-loader-B8USaJcS.js"
+        "assets/content.tsx-loader-Brb86DHg.js"
       ],
       "matches": [
         "<all_urls>"
@@ -332,7 +332,7 @@
         "assets/vitesse-dark-D0r3Knsf.js",
         "assets/vitesse-light-CVO1_9PV.js",
         "assets/wasm-CG6Dc4jp.js",
-        "assets/content.tsx-B964x_L8.js"
+        "assets/content.tsx-B1CQVtdB.js"
       ],
       "use_dynamic_url": false
     }
